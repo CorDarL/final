@@ -1,0 +1,663 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+    background-color: rgb(193, 216, 224);
+}
+
+div.container{
+    background-color: whitesmoke;
+    width: 70%;
+    margin: 0 auto;
+}
+
+header.header_one{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 2em;
+    padding: 30px 0 30px 60px;
+    color: #273d36;
+}
+
+div.hero img{
+    position: relative;
+    width: 100%;   
+}
+
+div.hero > p{
+    z-index: 100;
+    position: absolute;
+    color: #F2E9CE;
+    width: 500px;
+    top: 20%;
+    left: 18.5%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 24px;
+}
+
+
+    nav{
+        padding: 10px 0 15px 0;
+        border-bottom: 2px solid darkgray;
+    }
+
+    ul{
+    text-align: center;
+
+    }
+
+    li{
+    display: inline-block;
+    font-size: 2em;
+    width: 30%;
+    line-height: 3em;
+    background-color: #263530;
+    margin: 14px;
+    }
+
+    a{
+    display: block;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    color: #F2E9CE;
+    }
+
+
+header.header_two{ 
+    padding: 60px 0 40px 60px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1.5em;
+    color: #263530;
+}
+
+header.header_two > p{
+    width: 90%;
+    padding: 10px 0 20px 0;
+    color: #263530;
+}
+
+div.trailscontainer{
+    padding: 20px;
+}
+
+div.empty{
+    clear: both;
+    padding: 30px 0 30px 0;
+}
+
+div p{
+    color: #263530;
+}
+div h1{
+    color: #263530;
+}
+
+        .trail_one img{
+            float: left;
+            border-radius: 18px;
+            width: 33%;
+            margin-left: 20px;
+        }
+        .trail_one_text{
+            float: right;
+            width: 60%;
+            margin-right: 40px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .trail_one_title{
+            font-size: 36px;
+            padding-bottom: 18px;
+        }
+
+
+
+    div.trail_two{
+        clear: both;
+    }
+        .trail_two img{
+            float: right;
+            border-radius: 18px;
+            width: 33%;
+            margin-right: 20px;
+        }
+        .trail_two_text{
+            float: left;
+            width: 60%;
+            text-align: right;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .trail_two_title{
+            font-size: 36px;
+            padding-bottom: 18px;
+        }
+
+
+    div.trail_three{
+        clear: both;
+        }
+        .trail_three img{
+            float: left;
+            border-radius: 18px;
+            width: 33%;
+            margin-left: 20px;
+        }
+        .trail_three_text{
+            float: right;
+            width: 60%;
+            margin-right: 40px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .trail_three_title{
+            font-size: 36px;
+            padding-bottom: 18px;
+        }
+      
+
+
+    footer{
+        clear: both;
+        padding: 40px 0 40px 0;
+        width: 96%;
+        margin: auto;
+        border-top: 2px solid darkgrey;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: #263530;
+    }
+
+    
+/* About Page */
+
+.intro{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 20px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.intro_header{
+    padding: 15px 0;
+}
+
+.purpose{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 20px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.purpose_header{
+    padding: 15px 0;
+}
+
+.goals{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 20px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.goals_header{
+    padding: 15px 0;
+}
+
+.contact_button_container{
+    text-align: center;
+    padding: 20px 0 60px 0;
+}
+
+.contact_button_container > h1{
+    font-size: 2.5em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 30px 0;
+}
+
+.contact_button{
+    width: 40%;
+    padding: 30px 0;
+    display: inline-block;
+    background-color: #263530;
+    font-size: 2em;   
+    text-align: center;
+    
+}
+
+
+/* Browse Page */
+
+.browse_title{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 40px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.browse_header{
+    padding: 20px 0;
+}
+
+.gallery_title{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 40px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.gallery_header{
+    padding: 20px 0;
+}
+
+.gallery_button_container{
+    text-align: center;
+    padding: 20px 0 60px 0;
+}
+
+.gallery_button{
+    width: 40%;
+    padding: 30px 0;
+    display: inline-block;
+    background-color: #263530;
+    font-size: 2em;   
+    text-align: center;
+    
+}
+
+
+/* Resources Page */
+
+.etiquette{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 20px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.etiquette_header{
+    padding: 15px 0;
+}
+
+.fun_facts{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 20px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.fun_facts_header{
+    padding: 15px 0;
+}
+
+.map_header{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 20px;
+    font-size: 3em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.map_images{
+    display: flex;
+    justify-content: space-around;
+}
+
+.learn{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 40px 60px 40px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.learn_header{
+    padding: 20px 0;
+}
+
+
+/* Gallery Page */
+
+    .gallery_header h1{
+        text-align: center;
+        color: #263530;
+        width: auto;
+        padding: 40px 0 60px 0;
+        font-size: 70px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+    }
+
+    .gallery_images{
+        text-align: center;
+        padding-bottom: 60px;
+    }
+
+
+/* Contact Page */
+
+.social_media{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 20px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.social_media_header{
+    padding: 15px 0;
+}
+
+.email{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 20px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.email_header{
+    padding: 15px 0;
+}
+
+.phone{
+    text-align: center;
+    color: #263530;
+    width: auto;
+    padding: 20px 20px;
+    font-size: 1.6em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.phone_header{
+    padding: 15px 0;
+}
+
+
+
+
+/* Media Queries */
+
+@media screen and (max-width: 400px){
+
+div.container{
+    width: 100%;
+}
+
+    nav{
+        border: 0;
+    }
+
+    li{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin: 0%;
+        font-size: 1.5em;
+    }
+
+    header.header_one{
+            text-align: center;
+            margin: auto;
+            padding: 20px 0;
+            font-size: 1.25em;
+    }
+
+    div.hero > p{
+        text-align: center;
+        position: static;
+        color: #263530;
+        width: auto;
+        padding: 20px 12px;
+        font-size: 1em;
+    }
+
+    header.header_two > h1{
+        font-size: 3em;
+    }
+
+    header.header_two{
+        text-align: center;
+        margin: auto;
+        padding: 30px 0 20px 0;
+    }
+
+    div.empty{
+        padding: 20px 0;
+    }
+
+        div.trail_one img{
+            width: 100%;
+            margin: 0%;
+            float: none;
+        }
+        div.trail_one_text{
+            text-align: center;
+            margin: auto;
+            float: none;
+            width: 100%;    
+        }
+
+
+        div.trail_two img{
+            width: 100%;
+            margin: 0%;
+            float: none;
+        }
+        div.trail_two_text{
+            text-align: center;
+            margin: auto;
+            float: none; 
+            width: 100%;
+        }
+
+
+        div.trail_three img{
+            width: 100%;
+            margin: 0%;
+            float: none;
+        }
+        div.trail_three_text{
+            text-align: center;
+            margin: auto;
+            float: none;
+            width: 100%; 
+        }
+
+        .map_images{
+            display: flex;
+            flex-direction: column;
+        }
+
+        footer{
+            text-align: justify;
+            width: 90%;
+        }
+}
+
+@media screen and (min-width: 401px) and (max-width: 1025px){
+    
+    li{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin: 0%;
+        margin: 10px 0 10px 0;
+    }
+
+    header.header_one{
+        text-align: center;
+        margin: auto;
+        padding: 20px 0 20px 0;
+    }
+
+    div.cycle-slideshow{
+        padding-bottom: 20px;
+    }
+
+    div.hero > p{
+        text-align: center;
+        position: static;
+        color: #263530;
+        width: auto;
+        padding: 0 20px 20px 20px;
+        font-size: 1.25em;
+    }
+
+    header.header_two{
+        text-align: center;
+        margin: auto;
+        padding: 40px 0 40px 0;
+    }
+
+    header.header_two > p{
+        font-size: 1em;
+        width: 90%;
+    }
+
+    nav{
+        border: 0;
+        padding: 0;
+    }
+
+        div.trail_one img{
+            width: 100%;
+            margin: 0%;
+            float: none;
+        }
+        div.trail_one_text{
+            text-align: center;
+            margin: auto;
+            float: none; 
+            width: 90%;
+        }
+
+
+        div.trail_two img{
+            width: 100%;
+            margin: 0%;
+            float: none;
+        }
+        div.trail_two_text{
+            text-align: center;
+            margin: auto;
+            float: none;
+            width: 90%; 
+        }
+
+
+        div.trail_three img{
+            width: 100%;
+            margin: 0%;
+            float: none;
+        }
+        div.trail_three_text{
+            text-align: center;
+            margin: auto;
+            float: none; 
+            width: 90%;
+        }
+
+        .map{
+            padding: 40px 40px;
+        }
+        .map_images{
+            display: flex;
+            flex-direction: column;
+        }
+
+        footer{
+            text-align: justify;
+        }
+}
+
+@media screen and (min-width: 1026px) and (max-width: 1313px){
+    
+    ul{
+        display: flex;
+    }
+
+    article{
+        display: flex;
+        justify-content: space-around;
+    }
+
+    aside{
+        width: 50%;
+    }
+
+
+        .trail_one_image{
+            width: 40%;
+        }
+
+        .trail_one img{
+            width: 100%;
+        }
+
+        .trail_one_text{
+            float: none;
+            width: auto;
+            margin: 0;
+        }
+
+        .trail_two{
+            clear: none;
+        }
+        
+        .trail_two_image{
+            width: 40%;
+        }
+
+        .trail_two img{
+            float: none;
+            width: 100%;
+            margin-left: 20px;
+
+        }
+
+        .trail_two_text{
+            float: none;
+            width: 100%;
+            text-align: left;
+        }
+
+        .trail_three_image{
+            width: 40%;
+        }
+
+        .trail_three img{
+            width: 100%;
+        }
+
+        .trail_three_text{
+            float: none;
+            width: auto;
+            margin: 0;
+        }
+    
+}
+
+@media screen and (min-width: 1314px){
+    
+    ul{
+        display: flex;
+    }
+  
+}
